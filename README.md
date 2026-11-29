@@ -1,16 +1,14 @@
-# ICS26012-CPU-DISK-Scheduling-Simulator
 # CPU and Disk Scheduling Simulator
 
 ICS26012 – Operating Systems · Final Period Project
 Section: 3ITH · Group 8
 Repository: (https://github.com/hayanis/ICS26012-CPU-DISK-Scheduling-Simulator.git)
 
-| Member  | Algorithm                    | File                                     |
-|---------|------------------------------|------------------------------------------|
-| Pascual | FCFS (CPU, non-preemptive)   | `src/cpu/FcfsScheduler.java`             |
-| Larin   | Priority – Preemptive (CPU)  | `src/cpu/PriorityPreemptiveScheduler.java` |
-| Sabater | C-SCAN (Disk)                | `src/disk/CScanScheduler.java`           |
-| Larios  | C-LOOK (Disk)                | `src/disk/CLookScheduler.java`           |
+ Member                  Algorithm                    File                                     
+ Pascual, Hyannis Amber  FCFS (CPU, non-preemptive)   `src/cpu/FcfsScheduler.java`             
+ Larin, Emmanuel         Priority – Preemptive (CPU)  `src/cpu/PriorityPreemptiveScheduler.java` 
+ Sabater, Amiel Lauren   C-SCAN (Disk)                `src/disk/CScanScheduler.java`           
+ Larios, James           C-LOOK (Disk)                `src/disk/CLookScheduler.java`           
 
 ## Requirements
 Java 8 or newer. Only Java SE and Swing are used (no database, no internet).
